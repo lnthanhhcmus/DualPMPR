@@ -1,6 +1,6 @@
-# DualPGPR: Empowering Personalized Recommendations with Dual-Agent User Preference Mining and Knowledge Graph Reasoning 
+# Dual Policy-guided Multi-hop Path Reasoning for Explainable Knowledge Graph Recommendation
 
-The DualPGPR model is being reviewed.
+The DualPMPR model is being reviewed.
 
 ## Datasets
 The datasets used in the experiments are from Amazon available at http://jmcauley.ucsd.edu/data/amazon/. The preprocessed datasets are in the `preprocess` folder.
